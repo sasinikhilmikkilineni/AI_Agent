@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+**/build/
+*.class
+
+# Local config
+local.properties
+*.keystore
+*.jks
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# API keys — never commit secrets
+secrets.properties
+apikeys.properties
